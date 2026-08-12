@@ -172,3 +172,5 @@ personally deployed it to streamlit cloud or hugging face spaces yet
 myself, since that requires my own github/huggingface accounts - the
 steps above are exactly what needs to be done to actually complete
 tasks 1 and 2 for real.
+## Live DEmo
+[movie recommender app](https://movierecommender-cnracoybiz2xpjh6nhwbmj.streamlit.app/)
